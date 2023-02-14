@@ -27,3 +27,5 @@ Wireshark does three things:
 * 1 Packet Capture: Wireshark listens to a network connection in real time and then grabs entire streams of traffic;
 * 2 Filtering: Wireshark is capable of slicing and dicing all of this random live data using filters. By applying a filter, we can obtain just the information we require to see.
 * 3 Visualization: Wireshark, like any good packet sniffer, allows you to dive right into the very middle of a network packet. It also allows you to visualize entire conversations and network streams.
+
+## Things I want to know more about
