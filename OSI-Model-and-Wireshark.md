@@ -16,3 +16,14 @@ The OSI model is a series of layers through which computer systems use to commun
 * 2. Is responsible by establishing a link and move data between the different computers by using a MAC address (Media Access Control), establishes the protocols for data transmission and fragments frames to traverse different networks
 * 1 - Physical
 * 1. It is everything that involves physical connections to the system, like for example signaling, cabling, connectors
+
+
+# Wireshark
+
+Wireshark is a network protocol analyzer it's purpose is to capture packets from a network connection.
+It is a tool mostly used to troubleshoot network issues but can also be used to understand network traffic and how communication is performed by particular protocols and where it goes wrong when certain issues occur.
+Wireshark does three things:
+
+* 1 Packet Capture: Wireshark listens to a network connection in real time and then grabs entire streams of traffic;
+* 2 Filtering: Wireshark is capable of slicing and dicing all of this random live data using filters. By applying a filter, we can obtain just the information we require to see.
+* 3 Visualization: Wireshark, like any good packet sniffer, allows you to dive right into the very middle of a network packet. It also allows you to visualize entire conversations and network streams.
