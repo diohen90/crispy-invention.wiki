@@ -3,7 +3,7 @@
 The OSI model is a series of layers through which computer systems use to communicate, it has been created to provide a standard between the different existing systems to support the emergence of new and diverse networks. It consists of seven layers:
 
 * 7 - Application
-* 7. Is responsible for how the information received or sent is viewable by the user
+* 7. Is responsible for how the information received or sent is viewable by the user by using HTTP, FTP, SMB/CIFS, TFTP, and SMTP protocols
 * 6 - Presentation
 * 6. Is responsible for establishing data formatting and translation into a format specified by the Application layer, it is also responsible for data encryption, decryption, compression and decompression
 * 5 - Sessions
