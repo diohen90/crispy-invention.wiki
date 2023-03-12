@@ -21,3 +21,13 @@ Generally, the border router is configured for NAT i.e. the router which has one
 * Storage Area Network (SAN) is a type of computer network that is high speed and connects groups of storage devices to several servers. This network does not depend on LAN or WAN. Instead, a SAN moves the storage resources from the network to its own high-powered network. A SAN provides access to block-level data storage.
 
 * System Area Network (SAN) is a type of computer network that connects a cluster of high-performance computers. It is a connection-oriented and high bandwidth network. A SAN is a type of LAN that handles high amounts of information in large requests. This network is useful for processing applications that require high network performance.
+
+# IPv4 and IPv6 Addressing
+![IPv4 ](https://media.fs.com/images/community/upload/kindEditor/202110/07/ipv4-adress-1633571300-dsz7s7aL9Q.png)
+![IPv6](https://media.fs.com/images/community/upload/kindEditor/202110/07/ipv6-address-1633571321-vaS1xaeWr9.png)
+
+
+
+Source
+[NAT](https://www.geeksforgeeks.org/network-address-translation-nat/)
+[Network Types](https://www.geeksforgeeks.org/types-of-computer-networks/)
