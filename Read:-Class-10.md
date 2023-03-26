@@ -6,17 +6,17 @@
 
 * Example of services that would live on the publicly-accessible part:
 
-* Web servers or applications that need to be accessible to the internet, such as a website or a mobile app;
-* Load balancers or CDN (Content Delivery Network) services that distribute traffic across multiple servers or locations;
-* Public APIs (Application Programming Interfaces) that provide access to data or services to third-party developers or partners;
-* DNS (Domain Name System) servers that provide name resolution for internet-facing services.
+  * Web servers or applications that need to be accessible to the internet, such as a website or a mobile app;
+  * Load balancers or CDN (Content Delivery Network) services that distribute traffic across multiple servers or locations;
+  * Public APIs (Application Programming Interfaces) that provide access to data or services to third-party developers or partners;
+  * DNS (Domain Name System) servers that provide name resolution for internet-facing services.
 
-Example of services that would live on the privately-accesible part:
+* Example of services that would live on the privately-accesible part:
 
-* Database servers that store sensitive data, such as customer information or financial data;
-* Application servers or middleware that handle business logic or processing sensitive data;
-* Backup or storage servers that hold critical data or backups of sensitive systems;
-* Internal APIs that allow services within the VPC to communicate with each other securely.
+  * Database servers that store sensitive data, such as customer information or financial data;
+  * Application servers or middleware that handle business logic or processing sensitive data;
+  * Backup or storage servers that hold critical data or backups of sensitive systems;
+  * Internal APIs that allow services within the VPC to communicate with each other securely.
 
 3. What are the trade-offs of using a VPC vs traditional infrastructure?
 
