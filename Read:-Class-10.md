@@ -4,7 +4,7 @@
 
 2. What are examples of services that would live in the publicly-accessible part of the VPC? The privately-accessible part?
 
-Example of services that would live on the publicly-accessible part:
+* Example of services that would live on the publicly-accessible part:
 
 * Web servers or applications that need to be accessible to the internet, such as a website or a mobile app;
 * Load balancers or CDN (Content Delivery Network) services that distribute traffic across multiple servers or locations;
